@@ -1,6 +1,6 @@
 {
   "package": "uvicorn",
-  "last_updated": "0.54.0",
+  "last_updated": "0.55.0",
   "python_compatibility": {
     "3.7": {
       "version": "0.22.0",
@@ -19,20 +19,20 @@
       "released": "2026-09-25T06:52:35"
     },
     "3.11": {
-      "version": "0.54.0",
-      "released": "2026-09-25T06:52:35"
+      "version": "0.55.0",
+      "released": "2026-11-28T13:03:49"
     },
     "3.12": {
-      "version": "0.54.0",
-      "released": "2026-09-25T06:52:35"
+      "version": "0.55.0",
+      "released": "2026-11-28T13:03:49"
     },
     "3.13": {
-      "version": "0.54.0",
-      "released": "2026-09-25T06:52:35"
+      "version": "0.55.0",
+      "released": "2026-11-28T13:03:49"
     },
     "3.14": {
-      "version": "0.54.0",
-      "released": "2026-09-25T06:52:35"
+      "version": "0.55.0",
+      "released": "2026-11-28T13:03:49"
     }
   }
 }
