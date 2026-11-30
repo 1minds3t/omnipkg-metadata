@@ -1,6 +1,6 @@
 {
   "package": "narwhals",
-  "last_updated": "2.29.0",
+  "last_updated": "2.30.0",
   "python_compatibility": {
     "3.7": null,
     "3.8": {
@@ -12,24 +12,24 @@
       "released": "2026-05-08T12:29:01"
     },
     "3.10": {
-      "version": "2.29.0",
-      "released": "2026-11-17T15:30:41"
+      "version": "2.30.0",
+      "released": "2026-11-30T14:49:53"
     },
     "3.11": {
-      "version": "2.29.0",
-      "released": "2026-11-17T15:30:41"
+      "version": "2.30.0",
+      "released": "2026-11-30T14:49:53"
     },
     "3.12": {
-      "version": "2.29.0",
-      "released": "2026-11-17T15:30:41"
+      "version": "2.30.0",
+      "released": "2026-11-30T14:49:53"
     },
     "3.13": {
-      "version": "2.29.0",
-      "released": "2026-11-17T15:30:41"
+      "version": "2.30.0",
+      "released": "2026-11-30T14:49:53"
     },
     "3.14": {
-      "version": "2.29.0",
-      "released": "2026-11-17T15:30:41"
+      "version": "2.30.0",
+      "released": "2026-11-30T14:49:53"
     }
   }
 }

@@ -1,38 +1,38 @@
 {
   "package": "sentry-sdk",
-  "last_updated": "3.0.1",
+  "last_updated": "3.0.2",
   "python_compatibility": {
     "3.7": {
-      "version": "3.0.1",
-      "released": "2026-11-25T13:07:06"
+      "version": "3.0.2",
+      "released": "2026-11-30T08:53:52"
     },
     "3.8": {
-      "version": "3.0.1",
-      "released": "2026-11-25T13:07:06"
+      "version": "3.0.2",
+      "released": "2026-11-30T08:53:52"
     },
     "3.9": {
-      "version": "3.0.1",
-      "released": "2026-11-25T13:07:06"
+      "version": "3.0.2",
+      "released": "2026-11-30T08:53:52"
     },
     "3.10": {
-      "version": "3.0.1",
-      "released": "2026-11-25T13:07:06"
+      "version": "3.0.2",
+      "released": "2026-11-30T08:53:52"
     },
     "3.11": {
-      "version": "3.0.1",
-      "released": "2026-11-25T13:07:06"
+      "version": "3.0.2",
+      "released": "2026-11-30T08:53:52"
     },
     "3.12": {
-      "version": "3.0.1",
-      "released": "2026-11-25T13:07:06"
+      "version": "3.0.2",
+      "released": "2026-11-30T08:53:52"
     },
     "3.13": {
-      "version": "3.0.1",
-      "released": "2026-11-25T13:07:06"
+      "version": "3.0.2",
+      "released": "2026-11-30T08:53:52"
     },
     "3.14": {
-      "version": "3.0.1",
-      "released": "2026-11-25T13:07:06"
+      "version": "3.0.2",
+      "released": "2026-11-30T08:53:52"
     }
   }
 }

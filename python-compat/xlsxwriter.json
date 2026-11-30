@@ -1,38 +1,38 @@
 {
   "package": "xlsxwriter",
-  "last_updated": "3.3.4",
+  "last_updated": "3.3.5",
   "python_compatibility": {
     "3.7": {
       "version": "3.2.3",
       "released": "2025-04-17T10:11:21"
     },
     "3.8": {
-      "version": "3.3.4",
-      "released": "2026-11-22T12:41:18"
+      "version": "3.3.5",
+      "released": "2026-11-29T23:54:53"
     },
     "3.9": {
-      "version": "3.3.4",
-      "released": "2026-11-22T12:41:18"
+      "version": "3.3.5",
+      "released": "2026-11-29T23:54:53"
     },
     "3.10": {
-      "version": "3.3.4",
-      "released": "2026-11-22T12:41:18"
+      "version": "3.3.5",
+      "released": "2026-11-29T23:54:53"
     },
     "3.11": {
-      "version": "3.3.4",
-      "released": "2026-11-22T12:41:18"
+      "version": "3.3.5",
+      "released": "2026-11-29T23:54:53"
     },
     "3.12": {
-      "version": "3.3.4",
-      "released": "2026-11-22T12:41:18"
+      "version": "3.3.5",
+      "released": "2026-11-29T23:54:53"
     },
     "3.13": {
-      "version": "3.3.4",
-      "released": "2026-11-22T12:41:18"
+      "version": "3.3.5",
+      "released": "2026-11-29T23:54:53"
     },
     "3.14": {
-      "version": "3.3.4",
-      "released": "2026-11-22T12:41:18"
+      "version": "3.3.5",
+      "released": "2026-11-29T23:54:53"
     }
   }
 }
