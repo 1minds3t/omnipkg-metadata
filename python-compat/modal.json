@@ -1,6 +1,6 @@
 {
   "package": "modal",
-  "last_updated": "1.6.4",
+  "last_updated": "1.7.0",
   "python_compatibility": {
     "3.7": {
       "version": "0.56.4641",
@@ -19,20 +19,20 @@
       "released": "2026-11-12T04:15:31"
     },
     "3.11": {
-      "version": "1.6.4",
-      "released": "2026-11-12T04:15:31"
+      "version": "1.7.0",
+      "released": "2026-12-01T04:40:35"
     },
     "3.12": {
-      "version": "1.6.4",
-      "released": "2026-11-12T04:15:31"
+      "version": "1.7.0",
+      "released": "2026-12-01T04:40:35"
     },
     "3.13": {
-      "version": "1.6.4",
-      "released": "2026-11-12T04:15:31"
+      "version": "1.7.0",
+      "released": "2026-12-01T04:40:35"
     },
     "3.14": {
-      "version": "1.6.4",
-      "released": "2026-11-12T04:15:31"
+      "version": "1.7.0",
+      "released": "2026-12-01T04:40:35"
     }
   }
 }

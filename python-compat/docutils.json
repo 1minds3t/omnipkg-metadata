@@ -1,6 +1,6 @@
 {
   "package": "docutils",
-  "last_updated": "0.23",
+  "last_updated": "0.23.1",
   "python_compatibility": {
     "3.7": {
       "version": "0.20.1",
@@ -11,28 +11,28 @@
       "released": "2023-05-16T23:39:15"
     },
     "3.9": {
-      "version": "0.23",
-      "released": "2026-05-27T17:40:58"
+      "version": "0.23.1",
+      "released": "2026-12-01T15:56:22"
     },
     "3.10": {
-      "version": "0.23",
-      "released": "2026-05-27T17:40:58"
+      "version": "0.23.1",
+      "released": "2026-12-01T15:56:22"
     },
     "3.11": {
-      "version": "0.23",
-      "released": "2026-05-27T17:40:58"
+      "version": "0.23.1",
+      "released": "2026-12-01T15:56:22"
     },
     "3.12": {
-      "version": "0.23",
-      "released": "2026-05-27T17:40:58"
+      "version": "0.23.1",
+      "released": "2026-12-01T15:56:22"
     },
     "3.13": {
-      "version": "0.23",
-      "released": "2026-05-27T17:40:58"
+      "version": "0.23.1",
+      "released": "2026-12-01T15:56:22"
     },
     "3.14": {
-      "version": "0.23",
-      "released": "2026-05-27T17:40:58"
+      "version": "0.23.1",
+      "released": "2026-12-01T15:56:22"
     }
   }
 }
