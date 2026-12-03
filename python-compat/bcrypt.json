@@ -1,6 +1,6 @@
 {
   "package": "bcrypt",
-  "last_updated": "5.0.0",
+  "last_updated": "5.1.0",
   "python_compatibility": {
     "3.7": {
       "version": "4.2.1",
@@ -11,28 +11,28 @@
       "released": "2025-09-25T19:49:05"
     },
     "3.9": {
-      "version": "5.0.0",
-      "released": "2025-09-25T19:49:05"
+      "version": "5.1.0",
+      "released": "2026-12-01T23:05:09"
     },
     "3.10": {
-      "version": "5.0.0",
-      "released": "2025-09-25T19:49:05"
+      "version": "5.1.0",
+      "released": "2026-12-01T23:05:09"
     },
     "3.11": {
-      "version": "5.0.0",
-      "released": "2025-09-25T19:49:05"
+      "version": "5.1.0",
+      "released": "2026-12-01T23:05:09"
     },
     "3.12": {
-      "version": "5.0.0",
-      "released": "2025-09-25T19:49:05"
+      "version": "5.1.0",
+      "released": "2026-12-01T23:05:09"
     },
     "3.13": {
-      "version": "5.0.0",
-      "released": "2025-09-25T19:49:05"
+      "version": "5.1.0",
+      "released": "2026-12-01T23:05:09"
     },
     "3.14": {
-      "version": "5.0.0",
-      "released": "2025-09-25T19:49:05"
+      "version": "5.1.0",
+      "released": "2026-12-01T23:05:09"
     }
   }
 }
