@@ -1,6 +1,6 @@
 {
   "package": "google-api-python-client",
-  "last_updated": "2.202.0",
+  "last_updated": "2.203.0",
   "python_compatibility": {
     "3.7": {
       "version": "2.198.0",
@@ -15,24 +15,24 @@
       "released": "2026-06-25T14:32:39"
     },
     "3.10": {
-      "version": "2.202.0",
-      "released": "2026-11-10T14:27:32"
+      "version": "2.203.0",
+      "released": "2026-12-03T21:33:51"
     },
     "3.11": {
-      "version": "2.202.0",
-      "released": "2026-11-10T14:27:32"
+      "version": "2.203.0",
+      "released": "2026-12-03T21:33:51"
     },
     "3.12": {
-      "version": "2.202.0",
-      "released": "2026-11-10T14:27:32"
+      "version": "2.203.0",
+      "released": "2026-12-03T21:33:51"
     },
     "3.13": {
-      "version": "2.202.0",
-      "released": "2026-11-10T14:27:32"
+      "version": "2.203.0",
+      "released": "2026-12-03T21:33:51"
     },
     "3.14": {
-      "version": "2.202.0",
-      "released": "2026-11-10T14:27:32"
+      "version": "2.203.0",
+      "released": "2026-12-03T21:33:51"
     }
   }
 }

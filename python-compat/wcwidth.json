@@ -1,6 +1,6 @@
 {
   "package": "wcwidth",
-  "last_updated": "0.9.5",
+  "last_updated": "0.9.6",
   "python_compatibility": {
     "3.7": {
       "version": "0.2.14",
@@ -11,28 +11,28 @@
       "released": "2026-09-23T13:43:29"
     },
     "3.9": {
-      "version": "0.9.5",
-      "released": "2026-11-21T21:39:18"
+      "version": "0.9.6",
+      "released": "2026-12-03T15:40:49"
     },
     "3.10": {
-      "version": "0.9.5",
-      "released": "2026-11-21T21:39:18"
+      "version": "0.9.6",
+      "released": "2026-12-03T15:40:49"
     },
     "3.11": {
-      "version": "0.9.5",
-      "released": "2026-11-21T21:39:18"
+      "version": "0.9.6",
+      "released": "2026-12-03T15:40:49"
     },
     "3.12": {
-      "version": "0.9.5",
-      "released": "2026-11-21T21:39:18"
+      "version": "0.9.6",
+      "released": "2026-12-03T15:40:49"
     },
     "3.13": {
-      "version": "0.9.5",
-      "released": "2026-11-21T21:39:18"
+      "version": "0.9.6",
+      "released": "2026-12-03T15:40:49"
     },
     "3.14": {
-      "version": "0.9.5",
-      "released": "2026-11-21T21:39:18"
+      "version": "0.9.6",
+      "released": "2026-12-03T15:40:49"
     }
   }
 }

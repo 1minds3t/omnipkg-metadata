@@ -1,6 +1,6 @@
 {
   "package": "langchain-core",
-  "last_updated": "1.8.5",
+  "last_updated": "1.9.0",
   "python_compatibility": {
     "3.7": null,
     "3.8": null,
@@ -13,20 +13,20 @@
       "released": "2026-11-10T04:08:08"
     },
     "3.11": {
-      "version": "1.8.5",
-      "released": "2026-11-25T21:52:24"
+      "version": "1.9.0",
+      "released": "2026-12-03T16:25:24"
     },
     "3.12": {
-      "version": "1.8.5",
-      "released": "2026-11-25T21:52:24"
+      "version": "1.9.0",
+      "released": "2026-12-03T16:25:24"
     },
     "3.13": {
-      "version": "1.8.5",
-      "released": "2026-11-25T21:52:24"
+      "version": "1.9.0",
+      "released": "2026-12-03T16:25:24"
     },
     "3.14": {
-      "version": "1.8.5",
-      "released": "2026-11-25T21:52:24"
+      "version": "1.9.0",
+      "released": "2026-12-03T16:25:24"
     }
   }
 }
