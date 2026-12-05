@@ -1,38 +1,38 @@
 {
   "package": "phonenumbers",
-  "last_updated": "9.0.44",
+  "last_updated": "9.0.45",
   "python_compatibility": {
     "3.7": {
-      "version": "9.0.44",
-      "released": "2026-11-20T14:24:55"
+      "version": "9.0.45",
+      "released": "2026-12-04T11:24:12"
     },
     "3.8": {
-      "version": "9.0.44",
-      "released": "2026-11-20T14:24:55"
+      "version": "9.0.45",
+      "released": "2026-12-04T11:24:12"
     },
     "3.9": {
-      "version": "9.0.44",
-      "released": "2026-11-20T14:24:55"
+      "version": "9.0.45",
+      "released": "2026-12-04T11:24:12"
     },
     "3.10": {
-      "version": "9.0.44",
-      "released": "2026-11-20T14:24:55"
+      "version": "9.0.45",
+      "released": "2026-12-04T11:24:12"
     },
     "3.11": {
-      "version": "9.0.44",
-      "released": "2026-11-20T14:24:55"
+      "version": "9.0.45",
+      "released": "2026-12-04T11:24:12"
     },
     "3.12": {
-      "version": "9.0.44",
-      "released": "2026-11-20T14:24:55"
+      "version": "9.0.45",
+      "released": "2026-12-04T11:24:12"
     },
     "3.13": {
-      "version": "9.0.44",
-      "released": "2026-11-20T14:24:55"
+      "version": "9.0.45",
+      "released": "2026-12-04T11:24:12"
     },
     "3.14": {
-      "version": "9.0.44",
-      "released": "2026-11-20T14:24:55"
+      "version": "9.0.45",
+      "released": "2026-12-04T11:24:12"
     }
   }
 }

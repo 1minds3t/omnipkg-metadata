@@ -1,38 +1,38 @@
 {
   "package": "sqlalchemy",
-  "last_updated": "2.1.9",
+  "last_updated": "2.1.10",
   "python_compatibility": {
     "3.7": {
-      "version": "2.0.58",
-      "released": "2026-11-16T20:51:21"
+      "version": "2.0.59",
+      "released": "2026-12-04T21:49:27"
     },
     "3.8": {
-      "version": "2.0.58",
-      "released": "2026-11-16T20:51:21"
+      "version": "2.0.59",
+      "released": "2026-12-04T21:49:27"
     },
     "3.9": {
-      "version": "2.0.58",
-      "released": "2026-11-16T20:51:21"
+      "version": "2.0.59",
+      "released": "2026-12-04T21:49:27"
     },
     "3.10": {
-      "version": "2.0.58",
-      "released": "2026-11-16T20:51:21"
+      "version": "2.0.59",
+      "released": "2026-12-04T21:49:27"
     },
     "3.11": {
-      "version": "2.1.9",
-      "released": "2026-11-16T21:16:36"
+      "version": "2.1.10",
+      "released": "2026-12-04T22:14:06"
     },
     "3.12": {
-      "version": "2.1.9",
-      "released": "2026-11-16T21:16:36"
+      "version": "2.1.10",
+      "released": "2026-12-04T22:14:06"
     },
     "3.13": {
-      "version": "2.1.9",
-      "released": "2026-11-16T21:16:36"
+      "version": "2.1.10",
+      "released": "2026-12-04T22:14:06"
     },
     "3.14": {
-      "version": "2.1.9",
-      "released": "2026-11-16T21:16:36"
+      "version": "2.1.10",
+      "released": "2026-12-04T22:14:06"
     }
   }
 }
