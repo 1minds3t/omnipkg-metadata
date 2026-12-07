@@ -1,6 +1,6 @@
 {
   "package": "httpcore2",
-  "last_updated": "2.18.0",
+  "last_updated": "2.18.1",
   "python_compatibility": {
     "3.7": null,
     "3.8": {
@@ -16,20 +16,20 @@
       "released": "2026-10-18T16:29:19"
     },
     "3.11": {
-      "version": "2.18.0",
-      "released": "2026-12-04T11:08:46"
+      "version": "2.18.1",
+      "released": "2026-12-07T12:51:52"
     },
     "3.12": {
-      "version": "2.18.0",
-      "released": "2026-12-04T11:08:46"
+      "version": "2.18.1",
+      "released": "2026-12-07T12:51:52"
     },
     "3.13": {
-      "version": "2.18.0",
-      "released": "2026-12-04T11:08:46"
+      "version": "2.18.1",
+      "released": "2026-12-07T12:51:52"
     },
     "3.14": {
-      "version": "2.18.0",
-      "released": "2026-12-04T11:08:46"
+      "version": "2.18.1",
+      "released": "2026-12-07T12:51:52"
     }
   }
 }

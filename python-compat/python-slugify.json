@@ -1,6 +1,6 @@
 {
   "package": "python-slugify",
-  "last_updated": "9.2.0",
+  "last_updated": "9.2.1",
   "python_compatibility": {
     "3.7": {
       "version": "8.0.4",
@@ -15,24 +15,24 @@
       "released": "2024-02-08T18:32:43"
     },
     "3.10": {
-      "version": "9.2.0",
-      "released": "2026-11-16T19:48:48"
+      "version": "9.2.1",
+      "released": "2026-12-07T14:00:38"
     },
     "3.11": {
-      "version": "9.2.0",
-      "released": "2026-11-16T19:48:48"
+      "version": "9.2.1",
+      "released": "2026-12-07T14:00:38"
     },
     "3.12": {
-      "version": "9.2.0",
-      "released": "2026-11-16T19:48:48"
+      "version": "9.2.1",
+      "released": "2026-12-07T14:00:38"
     },
     "3.13": {
-      "version": "9.2.0",
-      "released": "2026-11-16T19:48:48"
+      "version": "9.2.1",
+      "released": "2026-12-07T14:00:38"
     },
     "3.14": {
-      "version": "9.2.0",
-      "released": "2026-11-16T19:48:48"
+      "version": "9.2.1",
+      "released": "2026-12-07T14:00:38"
     }
   }
 }

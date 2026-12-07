@@ -1,6 +1,6 @@
 {
   "package": "moto",
-  "last_updated": "5.2.6",
+  "last_updated": "5.2.7",
   "python_compatibility": {
     "3.7": {
       "version": "4.2.14",
@@ -15,24 +15,24 @@
       "released": "2026-03-08T21:06:41"
     },
     "3.10": {
-      "version": "5.2.6",
-      "released": "2026-11-23T10:33:11"
+      "version": "5.2.7",
+      "released": "2026-12-07T06:41:51"
     },
     "3.11": {
-      "version": "5.2.6",
-      "released": "2026-11-23T10:33:11"
+      "version": "5.2.7",
+      "released": "2026-12-07T06:41:51"
     },
     "3.12": {
-      "version": "5.2.6",
-      "released": "2026-11-23T10:33:11"
+      "version": "5.2.7",
+      "released": "2026-12-07T06:41:51"
     },
     "3.13": {
-      "version": "5.2.6",
-      "released": "2026-11-23T10:33:11"
+      "version": "5.2.7",
+      "released": "2026-12-07T06:41:51"
     },
     "3.14": {
-      "version": "5.2.6",
-      "released": "2026-11-23T10:33:11"
+      "version": "5.2.7",
+      "released": "2026-12-07T06:41:51"
     }
   }
 }
