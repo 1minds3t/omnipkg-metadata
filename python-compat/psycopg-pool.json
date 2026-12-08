@@ -1,6 +1,6 @@
 {
   "package": "psycopg-pool",
-  "last_updated": "3.3.3",
+  "last_updated": "3.3.4",
   "python_compatibility": {
     "3.7": {
       "version": "3.1.9",
@@ -15,24 +15,24 @@
       "released": "2025-11-21T22:34:31"
     },
     "3.10": {
-      "version": "3.3.3",
-      "released": "2026-09-22T15:53:23"
+      "version": "3.3.4",
+      "released": "2026-12-08T10:27:04"
     },
     "3.11": {
-      "version": "3.3.3",
-      "released": "2026-09-22T15:53:23"
+      "version": "3.3.4",
+      "released": "2026-12-08T10:27:04"
     },
     "3.12": {
-      "version": "3.3.3",
-      "released": "2026-09-22T15:53:23"
+      "version": "3.3.4",
+      "released": "2026-12-08T10:27:04"
     },
     "3.13": {
-      "version": "3.3.3",
-      "released": "2026-09-22T15:53:23"
+      "version": "3.3.4",
+      "released": "2026-12-08T10:27:04"
     },
     "3.14": {
-      "version": "3.3.3",
-      "released": "2026-09-22T15:53:23"
+      "version": "3.3.4",
+      "released": "2026-12-08T10:27:04"
     }
   }
 }

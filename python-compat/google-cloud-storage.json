@@ -1,6 +1,6 @@
 {
   "package": "google-cloud-storage",
-  "last_updated": "3.17.3",
+  "last_updated": "3.18.0",
   "python_compatibility": {
     "3.7": {
       "version": "3.9.0",
@@ -15,24 +15,24 @@
       "released": "2026-02-02T13:36:32"
     },
     "3.10": {
-      "version": "3.17.3",
-      "released": "2026-12-04T02:00:54"
+      "version": "3.18.0",
+      "released": "2026-12-08T07:55:00"
     },
     "3.11": {
-      "version": "3.17.3",
-      "released": "2026-12-04T02:00:54"
+      "version": "3.18.0",
+      "released": "2026-12-08T07:55:00"
     },
     "3.12": {
-      "version": "3.17.3",
-      "released": "2026-12-04T02:00:54"
+      "version": "3.18.0",
+      "released": "2026-12-08T07:55:00"
     },
     "3.13": {
-      "version": "3.17.3",
-      "released": "2026-12-04T02:00:54"
+      "version": "3.18.0",
+      "released": "2026-12-08T07:55:00"
     },
     "3.14": {
-      "version": "3.17.3",
-      "released": "2026-12-04T02:00:54"
+      "version": "3.18.0",
+      "released": "2026-12-08T07:55:00"
     }
   }
 }
