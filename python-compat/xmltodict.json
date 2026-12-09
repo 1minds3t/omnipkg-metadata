@@ -1,6 +1,6 @@
 {
   "package": "xmltodict",
-  "last_updated": "1.1.0",
+  "last_updated": "1.1.1",
   "python_compatibility": {
     "3.7": {
       "version": "0.15.0",
@@ -19,20 +19,20 @@
       "released": "2026-12-04T17:00:01"
     },
     "3.11": {
-      "version": "1.1.0",
-      "released": "2026-12-07T22:18:25"
+      "version": "1.1.1",
+      "released": "2026-12-08T23:48:48"
     },
     "3.12": {
-      "version": "1.1.0",
-      "released": "2026-12-07T22:18:25"
+      "version": "1.1.1",
+      "released": "2026-12-08T23:48:48"
     },
     "3.13": {
-      "version": "1.1.0",
-      "released": "2026-12-07T22:18:25"
+      "version": "1.1.1",
+      "released": "2026-12-08T23:48:48"
     },
     "3.14": {
-      "version": "1.1.0",
-      "released": "2026-12-07T22:18:25"
+      "version": "1.1.1",
+      "released": "2026-12-08T23:48:48"
     }
   }
 }

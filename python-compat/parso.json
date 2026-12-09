@@ -1,6 +1,6 @@
 {
   "package": "parso",
-  "last_updated": "0.8.7",
+  "last_updated": "0.8.8",
   "python_compatibility": {
     "3.7": {
       "version": "0.8.7",
@@ -15,24 +15,24 @@
       "released": "2026-05-01T23:12:58"
     },
     "3.10": {
-      "version": "0.8.7",
-      "released": "2026-05-01T23:12:58"
+      "version": "0.8.8",
+      "released": "2026-12-08T21:38:22"
     },
     "3.11": {
-      "version": "0.8.7",
-      "released": "2026-05-01T23:12:58"
+      "version": "0.8.8",
+      "released": "2026-12-08T21:38:22"
     },
     "3.12": {
-      "version": "0.8.7",
-      "released": "2026-05-01T23:12:58"
+      "version": "0.8.8",
+      "released": "2026-12-08T21:38:22"
     },
     "3.13": {
-      "version": "0.8.7",
-      "released": "2026-05-01T23:12:58"
+      "version": "0.8.8",
+      "released": "2026-12-08T21:38:22"
     },
     "3.14": {
-      "version": "0.8.7",
-      "released": "2026-05-01T23:12:58"
+      "version": "0.8.8",
+      "released": "2026-12-08T21:38:22"
     }
   }
 }
