@@ -1,6 +1,6 @@
 {
   "package": "langgraph-sdk",
-  "last_updated": "0.4.14",
+  "last_updated": "0.4.16",
   "python_compatibility": {
     "3.7": null,
     "3.8": null,
@@ -13,20 +13,20 @@
       "released": "2026-11-06T03:03:21"
     },
     "3.11": {
-      "version": "0.4.14",
-      "released": "2026-11-06T03:03:21"
+      "version": "0.4.16",
+      "released": "2026-12-10T17:22:02"
     },
     "3.12": {
-      "version": "0.4.14",
-      "released": "2026-11-06T03:03:21"
+      "version": "0.4.16",
+      "released": "2026-12-10T17:22:02"
     },
     "3.13": {
-      "version": "0.4.14",
-      "released": "2026-11-06T03:03:21"
+      "version": "0.4.16",
+      "released": "2026-12-10T17:22:02"
     },
     "3.14": {
-      "version": "0.4.14",
-      "released": "2026-11-06T03:03:21"
+      "version": "0.4.16",
+      "released": "2026-12-10T17:22:02"
     }
   }
 }

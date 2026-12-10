@@ -1,6 +1,6 @@
 {
   "package": "google-cloud-aiplatform",
-  "last_updated": "2.11.0",
+  "last_updated": "2.12.0",
   "python_compatibility": {
     "3.7": {
       "version": "1.34.0",
@@ -15,24 +15,24 @@
       "released": "2026-04-17T23:45:22"
     },
     "3.10": {
-      "version": "2.11.0",
-      "released": "2026-12-03T01:41:11"
+      "version": "2.12.0",
+      "released": "2026-12-09T18:57:07"
     },
     "3.11": {
-      "version": "2.11.0",
-      "released": "2026-12-03T01:41:11"
+      "version": "2.12.0",
+      "released": "2026-12-09T18:57:07"
     },
     "3.12": {
-      "version": "2.11.0",
-      "released": "2026-12-03T01:41:11"
+      "version": "2.12.0",
+      "released": "2026-12-09T18:57:07"
     },
     "3.13": {
-      "version": "2.11.0",
-      "released": "2026-12-03T01:41:11"
+      "version": "2.12.0",
+      "released": "2026-12-09T18:57:07"
     },
     "3.14": {
-      "version": "2.11.0",
-      "released": "2026-12-03T01:41:11"
+      "version": "2.12.0",
+      "released": "2026-12-09T18:57:07"
     }
   }
 }

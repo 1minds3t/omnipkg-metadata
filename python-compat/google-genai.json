@@ -1,6 +1,6 @@
 {
   "package": "google-genai",
-  "last_updated": "3.8.0",
+  "last_updated": "3.9.0",
   "python_compatibility": {
     "3.7": null,
     "3.8": null,
@@ -13,20 +13,20 @@
       "released": "2026-10-23T00:06:26"
     },
     "3.11": {
-      "version": "3.8.0",
-      "released": "2026-12-08T03:14:16"
+      "version": "3.9.0",
+      "released": "2026-12-10T00:04:04"
     },
     "3.12": {
-      "version": "3.8.0",
-      "released": "2026-12-08T03:14:16"
+      "version": "3.9.0",
+      "released": "2026-12-10T00:04:04"
     },
     "3.13": {
-      "version": "3.8.0",
-      "released": "2026-12-08T03:14:16"
+      "version": "3.9.0",
+      "released": "2026-12-10T00:04:04"
     },
     "3.14": {
-      "version": "3.8.0",
-      "released": "2026-12-08T03:14:16"
+      "version": "3.9.0",
+      "released": "2026-12-10T00:04:04"
     }
   }
 }

@@ -1,6 +1,6 @@
 {
   "package": "hypothesis",
-  "last_updated": "6.170.35",
+  "last_updated": "6.170.40",
   "python_compatibility": {
     "3.7": {
       "version": "6.79.4",
@@ -19,20 +19,20 @@
       "released": "2026-10-05T23:24:25"
     },
     "3.11": {
-      "version": "6.170.35",
-      "released": "2026-12-08T23:00:32"
+      "version": "6.170.40",
+      "released": "2026-12-10T08:58:14"
     },
     "3.12": {
-      "version": "6.170.35",
-      "released": "2026-12-08T23:00:32"
+      "version": "6.170.40",
+      "released": "2026-12-10T08:58:14"
     },
     "3.13": {
-      "version": "6.170.35",
-      "released": "2026-12-08T23:00:32"
+      "version": "6.170.40",
+      "released": "2026-12-10T08:58:14"
     },
     "3.14": {
-      "version": "6.170.35",
-      "released": "2026-12-08T23:00:32"
+      "version": "6.170.40",
+      "released": "2026-12-10T08:58:14"
     }
   }
 }

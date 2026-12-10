@@ -1,6 +1,6 @@
 {
   "package": "pip",
-  "last_updated": "26.3",
+  "last_updated": "26.3.1",
   "python_compatibility": {
     "3.7": {
       "version": "24.0",
@@ -15,24 +15,24 @@
       "released": "2026-02-05T02:20:16"
     },
     "3.10": {
-      "version": "26.3",
-      "released": "2026-11-02T20:34:25"
+      "version": "26.3.1",
+      "released": "2026-12-10T06:47:33"
     },
     "3.11": {
-      "version": "26.3",
-      "released": "2026-11-02T20:34:25"
+      "version": "26.3.1",
+      "released": "2026-12-10T06:47:33"
     },
     "3.12": {
-      "version": "26.3",
-      "released": "2026-11-02T20:34:25"
+      "version": "26.3.1",
+      "released": "2026-12-10T06:47:33"
     },
     "3.13": {
-      "version": "26.3",
-      "released": "2026-11-02T20:34:25"
+      "version": "26.3.1",
+      "released": "2026-12-10T06:47:33"
     },
     "3.14": {
-      "version": "26.3",
-      "released": "2026-11-02T20:34:25"
+      "version": "26.3.1",
+      "released": "2026-12-10T06:47:33"
     }
   }
 }

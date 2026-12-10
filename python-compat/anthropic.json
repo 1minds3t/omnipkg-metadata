@@ -1,6 +1,6 @@
 {
   "package": "anthropic",
-  "last_updated": "2.18.0",
+  "last_updated": "2.20.0",
   "python_compatibility": {
     "3.7": {
       "version": "0.38.0",
@@ -15,24 +15,24 @@
       "released": "2026-08-19T22:00:44"
     },
     "3.10": {
-      "version": "2.18.0",
-      "released": "2026-12-07T18:37:03"
+      "version": "2.20.0",
+      "released": "2026-12-10T18:10:38"
     },
     "3.11": {
-      "version": "2.18.0",
-      "released": "2026-12-07T18:37:03"
+      "version": "2.20.0",
+      "released": "2026-12-10T18:10:38"
     },
     "3.12": {
-      "version": "2.18.0",
-      "released": "2026-12-07T18:37:03"
+      "version": "2.20.0",
+      "released": "2026-12-10T18:10:38"
     },
     "3.13": {
-      "version": "2.18.0",
-      "released": "2026-12-07T18:37:03"
+      "version": "2.20.0",
+      "released": "2026-12-10T18:10:38"
     },
     "3.14": {
-      "version": "2.18.0",
-      "released": "2026-12-07T18:37:03"
+      "version": "2.20.0",
+      "released": "2026-12-10T18:10:38"
     }
   }
 }

@@ -1,6 +1,6 @@
 {
   "package": "langsmith",
-  "last_updated": "0.16.10",
+  "last_updated": "0.16.11",
   "python_compatibility": {
     "3.7": null,
     "3.8": null,
@@ -13,20 +13,20 @@
       "released": "2026-11-02T00:58:43"
     },
     "3.11": {
-      "version": "0.16.10",
-      "released": "2026-12-08T10:15:54"
+      "version": "0.16.11",
+      "released": "2026-12-10T18:00:44"
     },
     "3.12": {
-      "version": "0.16.10",
-      "released": "2026-12-08T10:15:54"
+      "version": "0.16.11",
+      "released": "2026-12-10T18:00:44"
     },
     "3.13": {
-      "version": "0.16.10",
-      "released": "2026-12-08T10:15:54"
+      "version": "0.16.11",
+      "released": "2026-12-10T18:00:44"
     },
     "3.14": {
-      "version": "0.16.10",
-      "released": "2026-12-08T10:15:54"
+      "version": "0.16.11",
+      "released": "2026-12-10T18:00:44"
     }
   }
 }
