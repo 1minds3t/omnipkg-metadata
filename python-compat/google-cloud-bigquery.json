@@ -1,6 +1,6 @@
 {
   "package": "google-cloud-bigquery",
-  "last_updated": "3.47.1",
+  "last_updated": "3.47.2",
   "python_compatibility": {
     "3.7": {
       "version": "3.30.0",
@@ -19,20 +19,20 @@
       "released": "2026-10-29T17:35:31"
     },
     "3.11": {
-      "version": "3.47.1",
-      "released": "2026-12-03T20:37:22"
+      "version": "3.47.2",
+      "released": "2026-12-10T21:08:20"
     },
     "3.12": {
-      "version": "3.47.1",
-      "released": "2026-12-03T20:37:22"
+      "version": "3.47.2",
+      "released": "2026-12-10T21:08:20"
     },
     "3.13": {
-      "version": "3.47.1",
-      "released": "2026-12-03T20:37:22"
+      "version": "3.47.2",
+      "released": "2026-12-10T21:08:20"
     },
     "3.14": {
-      "version": "3.47.1",
-      "released": "2026-12-03T20:37:22"
+      "version": "3.47.2",
+      "released": "2026-12-10T21:08:20"
     }
   }
 }

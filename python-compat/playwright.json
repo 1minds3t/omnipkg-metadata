@@ -1,6 +1,6 @@
 {
   "package": "playwright",
-  "last_updated": "1.65.3",
+  "last_updated": "1.66.0",
   "python_compatibility": {
     "3.7": {
       "version": "1.35.0",
@@ -15,24 +15,24 @@
       "released": "2026-05-18T12:00:31"
     },
     "3.10": {
-      "version": "1.65.3",
-      "released": "2026-12-01T22:24:42"
+      "version": "1.66.0",
+      "released": "2026-12-10T22:30:12"
     },
     "3.11": {
-      "version": "1.65.3",
-      "released": "2026-12-01T22:24:42"
+      "version": "1.66.0",
+      "released": "2026-12-10T22:30:12"
     },
     "3.12": {
-      "version": "1.65.3",
-      "released": "2026-12-01T22:24:42"
+      "version": "1.66.0",
+      "released": "2026-12-10T22:30:12"
     },
     "3.13": {
-      "version": "1.65.3",
-      "released": "2026-12-01T22:24:42"
+      "version": "1.66.0",
+      "released": "2026-12-10T22:30:12"
     },
     "3.14": {
-      "version": "1.65.3",
-      "released": "2026-12-01T22:24:42"
+      "version": "1.66.0",
+      "released": "2026-12-10T22:30:12"
     }
   }
 }

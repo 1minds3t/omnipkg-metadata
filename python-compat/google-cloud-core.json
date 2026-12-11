@@ -1,6 +1,6 @@
 {
   "package": "google-cloud-core",
-  "last_updated": "2.9.0",
+  "last_updated": "2.9.1",
   "python_compatibility": {
     "3.7": {
       "version": "2.5.0",
@@ -15,24 +15,24 @@
       "released": "2026-03-30T22:48:31"
     },
     "3.10": {
-      "version": "2.9.0",
-      "released": "2026-12-07T19:50:02"
+      "version": "2.9.1",
+      "released": "2026-12-10T20:52:09"
     },
     "3.11": {
-      "version": "2.9.0",
-      "released": "2026-12-07T19:50:02"
+      "version": "2.9.1",
+      "released": "2026-12-10T20:52:09"
     },
     "3.12": {
-      "version": "2.9.0",
-      "released": "2026-12-07T19:50:02"
+      "version": "2.9.1",
+      "released": "2026-12-10T20:52:09"
     },
     "3.13": {
-      "version": "2.9.0",
-      "released": "2026-12-07T19:50:02"
+      "version": "2.9.1",
+      "released": "2026-12-10T20:52:09"
     },
     "3.14": {
-      "version": "2.9.0",
-      "released": "2026-12-07T19:50:02"
+      "version": "2.9.1",
+      "released": "2026-12-10T20:52:09"
     }
   }
 }

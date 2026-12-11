@@ -1,6 +1,6 @@
 {
   "package": "langchain",
-  "last_updated": "1.5.3",
+  "last_updated": "1.6.0",
   "python_compatibility": {
     "3.7": {
       "version": "0.0.27",
@@ -19,20 +19,20 @@
       "released": "2026-11-10T18:37:17"
     },
     "3.11": {
-      "version": "1.5.3",
-      "released": "2026-12-09T02:15:38"
+      "version": "1.6.0",
+      "released": "2026-12-10T21:19:46"
     },
     "3.12": {
-      "version": "1.5.3",
-      "released": "2026-12-09T02:15:38"
+      "version": "1.6.0",
+      "released": "2026-12-10T21:19:46"
     },
     "3.13": {
-      "version": "1.5.3",
-      "released": "2026-12-09T02:15:38"
+      "version": "1.6.0",
+      "released": "2026-12-10T21:19:46"
     },
     "3.14": {
-      "version": "1.5.3",
-      "released": "2026-12-09T02:15:38"
+      "version": "1.6.0",
+      "released": "2026-12-10T21:19:46"
     }
   }
 }
