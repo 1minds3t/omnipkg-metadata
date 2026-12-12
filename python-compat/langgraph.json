@@ -1,6 +1,6 @@
 {
   "package": "langgraph",
-  "last_updated": "1.3.2",
+  "last_updated": "1.3.3",
   "python_compatibility": {
     "3.7": null,
     "3.8": null,
@@ -13,20 +13,20 @@
       "released": "2026-12-01T15:43:03"
     },
     "3.11": {
-      "version": "1.3.2",
-      "released": "2026-12-10T17:47:57"
+      "version": "1.3.3",
+      "released": "2026-12-12T00:30:12"
     },
     "3.12": {
-      "version": "1.3.2",
-      "released": "2026-12-10T17:47:57"
+      "version": "1.3.3",
+      "released": "2026-12-12T00:30:12"
     },
     "3.13": {
-      "version": "1.3.2",
-      "released": "2026-12-10T17:47:57"
+      "version": "1.3.3",
+      "released": "2026-12-12T00:30:12"
     },
     "3.14": {
-      "version": "1.3.2",
-      "released": "2026-12-10T17:47:57"
+      "version": "1.3.3",
+      "released": "2026-12-12T00:30:12"
     }
   }
 }
