@@ -1,6 +1,6 @@
 {
   "package": "google-auth",
-  "last_updated": "2.63.5",
+  "last_updated": "2.63.6",
   "python_compatibility": {
     "3.7": {
       "version": "2.46.0",
@@ -15,24 +15,24 @@
       "released": "2026-04-30T21:19:27"
     },
     "3.10": {
-      "version": "2.63.5",
-      "released": "2026-12-10T20:53:29"
+      "version": "2.63.6",
+      "released": "2026-12-14T18:37:09"
     },
     "3.11": {
-      "version": "2.63.5",
-      "released": "2026-12-10T20:53:29"
+      "version": "2.63.6",
+      "released": "2026-12-14T18:37:09"
     },
     "3.12": {
-      "version": "2.63.5",
-      "released": "2026-12-10T20:53:29"
+      "version": "2.63.6",
+      "released": "2026-12-14T18:37:09"
     },
     "3.13": {
-      "version": "2.63.5",
-      "released": "2026-12-10T20:53:29"
+      "version": "2.63.6",
+      "released": "2026-12-14T18:37:09"
     },
     "3.14": {
-      "version": "2.63.5",
-      "released": "2026-12-10T20:53:29"
+      "version": "2.63.6",
+      "released": "2026-12-14T18:37:09"
     }
   }
 }

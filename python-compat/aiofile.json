@@ -1,6 +1,6 @@
 {
   "package": "aiofile",
-  "last_updated": "3.12.3",
+  "last_updated": "3.14.0",
   "python_compatibility": {
     "3.7": {
       "version": "3.8.8",
@@ -19,20 +19,20 @@
       "released": "2024-10-08T10:39:32"
     },
     "3.11": {
-      "version": "3.12.3",
-      "released": "2026-08-04T22:59:25"
+      "version": "3.14.0",
+      "released": "2026-12-14T11:42:28"
     },
     "3.12": {
-      "version": "3.12.3",
-      "released": "2026-08-04T22:59:25"
+      "version": "3.14.0",
+      "released": "2026-12-14T11:42:28"
     },
     "3.13": {
-      "version": "3.12.3",
-      "released": "2026-08-04T22:59:25"
+      "version": "3.14.0",
+      "released": "2026-12-14T11:42:28"
     },
     "3.14": {
-      "version": "3.12.3",
-      "released": "2026-08-04T22:59:25"
+      "version": "3.14.0",
+      "released": "2026-12-14T11:42:28"
     }
   }
 }

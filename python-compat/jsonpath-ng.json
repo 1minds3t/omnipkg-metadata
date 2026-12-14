@@ -1,6 +1,6 @@
 {
   "package": "jsonpath-ng",
-  "last_updated": "1.17.0",
+  "last_updated": "1.18.0",
   "python_compatibility": {
     "3.7": {
       "version": "1.9.0",
@@ -19,20 +19,20 @@
       "released": "2026-10-05T18:15:12"
     },
     "3.11": {
-      "version": "1.17.0",
-      "released": "2026-12-01T00:09:16"
+      "version": "1.18.0",
+      "released": "2026-12-14T18:28:53"
     },
     "3.12": {
-      "version": "1.17.0",
-      "released": "2026-12-01T00:09:16"
+      "version": "1.18.0",
+      "released": "2026-12-14T18:28:53"
     },
     "3.13": {
-      "version": "1.17.0",
-      "released": "2026-12-01T00:09:16"
+      "version": "1.18.0",
+      "released": "2026-12-14T18:28:53"
     },
     "3.14": {
-      "version": "1.17.0",
-      "released": "2026-12-01T00:09:16"
+      "version": "1.18.0",
+      "released": "2026-12-14T18:28:53"
     }
   }
 }
