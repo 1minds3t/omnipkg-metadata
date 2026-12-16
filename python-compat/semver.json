@@ -1,6 +1,6 @@
 {
   "package": "semver",
-  "last_updated": "3.2.1",
+  "last_updated": "3.2.2",
   "python_compatibility": {
     "3.7": {
       "version": "3.0.4",
@@ -19,20 +19,20 @@
       "released": "2026-12-06T07:29:11"
     },
     "3.11": {
-      "version": "3.2.1",
-      "released": "2026-12-06T07:29:11"
+      "version": "3.2.2",
+      "released": "2026-12-16T14:05:54"
     },
     "3.12": {
-      "version": "3.2.1",
-      "released": "2026-12-06T07:29:11"
+      "version": "3.2.2",
+      "released": "2026-12-16T14:05:54"
     },
     "3.13": {
-      "version": "3.2.1",
-      "released": "2026-12-06T07:29:11"
+      "version": "3.2.2",
+      "released": "2026-12-16T14:05:54"
     },
     "3.14": {
-      "version": "3.2.1",
-      "released": "2026-12-06T07:29:11"
+      "version": "3.2.2",
+      "released": "2026-12-16T14:05:54"
     }
   }
 }

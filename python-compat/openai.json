@@ -1,6 +1,6 @@
 {
   "package": "openai",
-  "last_updated": "3.69.1",
+  "last_updated": "3.71.0",
   "python_compatibility": {
     "3.7": {
       "version": "0.10.5",
@@ -15,24 +15,24 @@
       "released": "2026-07-23T20:15:48"
     },
     "3.10": {
-      "version": "3.69.1",
-      "released": "2026-12-14T22:08:45"
+      "version": "3.71.0",
+      "released": "2026-12-16T06:52:49"
     },
     "3.11": {
-      "version": "3.69.1",
-      "released": "2026-12-14T22:08:45"
+      "version": "3.71.0",
+      "released": "2026-12-16T06:52:49"
     },
     "3.12": {
-      "version": "3.69.1",
-      "released": "2026-12-14T22:08:45"
+      "version": "3.71.0",
+      "released": "2026-12-16T06:52:49"
     },
     "3.13": {
-      "version": "3.69.1",
-      "released": "2026-12-14T22:08:45"
+      "version": "3.71.0",
+      "released": "2026-12-16T06:52:49"
     },
     "3.14": {
-      "version": "3.69.1",
-      "released": "2026-12-14T22:08:45"
+      "version": "3.71.0",
+      "released": "2026-12-16T06:52:49"
     }
   }
 }
