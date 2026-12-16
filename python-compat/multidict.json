@@ -1,6 +1,6 @@
 {
   "package": "multidict",
-  "last_updated": "7.2.1",
+  "last_updated": "7.3.0",
   "python_compatibility": {
     "3.7": {
       "version": "6.0.5",
@@ -19,20 +19,20 @@
       "released": "2026-10-09T13:58:50"
     },
     "3.11": {
-      "version": "7.2.1",
-      "released": "2026-10-24T20:40:02"
+      "version": "7.3.0",
+      "released": "2026-12-15T17:13:47"
     },
     "3.12": {
-      "version": "7.2.1",
-      "released": "2026-10-24T20:40:02"
+      "version": "7.3.0",
+      "released": "2026-12-15T17:13:47"
     },
     "3.13": {
-      "version": "7.2.1",
-      "released": "2026-10-24T20:40:02"
+      "version": "7.3.0",
+      "released": "2026-12-15T17:13:47"
     },
     "3.14": {
-      "version": "7.2.1",
-      "released": "2026-10-24T20:40:02"
+      "version": "7.3.0",
+      "released": "2026-12-15T17:13:47"
     }
   }
 }

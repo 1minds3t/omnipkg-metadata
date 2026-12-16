@@ -1,6 +1,6 @@
 {
   "package": "langgraph-checkpoint",
-  "last_updated": "4.3.2",
+  "last_updated": "4.4.0",
   "python_compatibility": {
     "3.7": null,
     "3.8": null,
@@ -13,20 +13,20 @@
       "released": "2026-11-14T01:31:03"
     },
     "3.11": {
-      "version": "4.3.2",
-      "released": "2026-11-14T01:31:03"
+      "version": "4.4.0",
+      "released": "2026-12-14T22:28:59"
     },
     "3.12": {
-      "version": "4.3.2",
-      "released": "2026-11-14T01:31:03"
+      "version": "4.4.0",
+      "released": "2026-12-14T22:28:59"
     },
     "3.13": {
-      "version": "4.3.2",
-      "released": "2026-11-14T01:31:03"
+      "version": "4.4.0",
+      "released": "2026-12-14T22:28:59"
     },
     "3.14": {
-      "version": "4.3.2",
-      "released": "2026-11-14T01:31:03"
+      "version": "4.4.0",
+      "released": "2026-12-14T22:28:59"
     }
   }
 }

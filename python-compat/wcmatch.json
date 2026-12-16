@@ -1,6 +1,6 @@
 {
   "package": "wcmatch",
-  "last_updated": "13.0",
+  "last_updated": "13.0.1",
   "python_compatibility": {
     "3.7": {
       "version": "8.4.1",
@@ -19,20 +19,20 @@
       "released": "2026-10-10T13:10:52"
     },
     "3.11": {
-      "version": "13.0",
-      "released": "2026-12-01T15:23:59"
+      "version": "13.0.1",
+      "released": "2026-12-15T03:51:23"
     },
     "3.12": {
-      "version": "13.0",
-      "released": "2026-12-01T15:23:59"
+      "version": "13.0.1",
+      "released": "2026-12-15T03:51:23"
     },
     "3.13": {
-      "version": "13.0",
-      "released": "2026-12-01T15:23:59"
+      "version": "13.0.1",
+      "released": "2026-12-15T03:51:23"
     },
     "3.14": {
-      "version": "13.0",
-      "released": "2026-12-01T15:23:59"
+      "version": "13.0.1",
+      "released": "2026-12-15T03:51:23"
     }
   }
 }

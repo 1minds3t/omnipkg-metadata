@@ -1,6 +1,6 @@
 {
   "package": "fastmcp-slim",
-  "last_updated": "4.2.9",
+  "last_updated": "4.2.10",
   "python_compatibility": {
     "3.7": null,
     "3.8": null,
@@ -10,20 +10,20 @@
       "released": "2026-11-10T20:44:30"
     },
     "3.11": {
-      "version": "4.2.9",
-      "released": "2026-12-12T00:17:41"
+      "version": "4.2.10",
+      "released": "2026-12-15T17:59:37"
     },
     "3.12": {
-      "version": "4.2.9",
-      "released": "2026-12-12T00:17:41"
+      "version": "4.2.10",
+      "released": "2026-12-15T17:59:37"
     },
     "3.13": {
-      "version": "4.2.9",
-      "released": "2026-12-12T00:17:41"
+      "version": "4.2.10",
+      "released": "2026-12-15T17:59:37"
     },
     "3.14": {
-      "version": "4.2.9",
-      "released": "2026-12-12T00:17:41"
+      "version": "4.2.10",
+      "released": "2026-12-15T17:59:37"
     }
   }
 }

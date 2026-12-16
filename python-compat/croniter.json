@@ -1,6 +1,6 @@
 {
   "package": "croniter",
-  "last_updated": "7.0.0",
+  "last_updated": "8.0.0",
   "python_compatibility": {
     "3.7": {
       "version": "6.0.0",
@@ -19,20 +19,20 @@
       "released": "2026-11-09T06:52:38"
     },
     "3.11": {
-      "version": "7.0.0",
-      "released": "2026-11-09T06:52:38"
+      "version": "8.0.0",
+      "released": "2026-12-15T05:24:57"
     },
     "3.12": {
-      "version": "7.0.0",
-      "released": "2026-11-09T06:52:38"
+      "version": "8.0.0",
+      "released": "2026-12-15T05:24:57"
     },
     "3.13": {
-      "version": "7.0.0",
-      "released": "2026-11-09T06:52:38"
+      "version": "8.0.0",
+      "released": "2026-12-15T05:24:57"
     },
     "3.14": {
-      "version": "7.0.0",
-      "released": "2026-11-09T06:52:38"
+      "version": "8.0.0",
+      "released": "2026-12-15T05:24:57"
     }
   }
 }
