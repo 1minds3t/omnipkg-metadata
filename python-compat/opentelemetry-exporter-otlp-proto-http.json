@@ -1,6 +1,6 @@
 {
   "package": "opentelemetry-exporter-otlp-proto-http",
-  "last_updated": "1.46.1",
+  "last_updated": "1.46.2",
   "python_compatibility": {
     "3.7": {
       "version": "1.22.0",
@@ -15,24 +15,24 @@
       "released": "2026-04-24T13:15:21"
     },
     "3.10": {
-      "version": "1.46.1",
-      "released": "2026-12-04T21:25:51"
+      "version": "1.46.2",
+      "released": "2026-12-17T10:11:05"
     },
     "3.11": {
-      "version": "1.46.1",
-      "released": "2026-12-04T21:25:51"
+      "version": "1.46.2",
+      "released": "2026-12-17T10:11:05"
     },
     "3.12": {
-      "version": "1.46.1",
-      "released": "2026-12-04T21:25:51"
+      "version": "1.46.2",
+      "released": "2026-12-17T10:11:05"
     },
     "3.13": {
-      "version": "1.46.1",
-      "released": "2026-12-04T21:25:51"
+      "version": "1.46.2",
+      "released": "2026-12-17T10:11:05"
     },
     "3.14": {
-      "version": "1.46.1",
-      "released": "2026-12-04T21:25:51"
+      "version": "1.46.2",
+      "released": "2026-12-17T10:11:05"
     }
   }
 }

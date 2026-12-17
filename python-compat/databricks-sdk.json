@@ -1,6 +1,6 @@
 {
   "package": "databricks-sdk",
-  "last_updated": "0.177.0",
+  "last_updated": "0.178.0",
   "python_compatibility": {
     "3.7": {
       "version": "0.102.0",
@@ -15,24 +15,24 @@
       "released": "2026-03-19T08:15:52"
     },
     "3.10": {
-      "version": "0.177.0",
-      "released": "2026-12-16T05:24:11"
+      "version": "0.178.0",
+      "released": "2026-12-17T05:24:02"
     },
     "3.11": {
-      "version": "0.177.0",
-      "released": "2026-12-16T05:24:11"
+      "version": "0.178.0",
+      "released": "2026-12-17T05:24:02"
     },
     "3.12": {
-      "version": "0.177.0",
-      "released": "2026-12-16T05:24:11"
+      "version": "0.178.0",
+      "released": "2026-12-17T05:24:02"
     },
     "3.13": {
-      "version": "0.177.0",
-      "released": "2026-12-16T05:24:11"
+      "version": "0.178.0",
+      "released": "2026-12-17T05:24:02"
     },
     "3.14": {
-      "version": "0.177.0",
-      "released": "2026-12-16T05:24:11"
+      "version": "0.178.0",
+      "released": "2026-12-17T05:24:02"
     }
   }
 }
