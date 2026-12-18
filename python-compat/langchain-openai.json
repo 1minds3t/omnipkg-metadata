@@ -1,6 +1,6 @@
 {
   "package": "langchain-openai",
-  "last_updated": "1.8.10",
+  "last_updated": "1.8.11",
   "python_compatibility": {
     "3.7": null,
     "3.8": null,
@@ -13,20 +13,20 @@
       "released": "2026-11-04T16:55:35"
     },
     "3.11": {
-      "version": "1.8.10",
-      "released": "2026-12-14T16:37:20"
+      "version": "1.8.11",
+      "released": "2026-12-17T23:51:45"
     },
     "3.12": {
-      "version": "1.8.10",
-      "released": "2026-12-14T16:37:20"
+      "version": "1.8.11",
+      "released": "2026-12-17T23:51:45"
     },
     "3.13": {
-      "version": "1.8.10",
-      "released": "2026-12-14T16:37:20"
+      "version": "1.8.11",
+      "released": "2026-12-17T23:51:45"
     },
     "3.14": {
-      "version": "1.8.10",
-      "released": "2026-12-14T16:37:20"
+      "version": "1.8.11",
+      "released": "2026-12-17T23:51:45"
     }
   }
 }

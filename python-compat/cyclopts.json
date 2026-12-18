@@ -1,6 +1,6 @@
 {
   "package": "cyclopts",
-  "last_updated": "5.7.6",
+  "last_updated": "5.8.0",
   "python_compatibility": {
     "3.7": null,
     "3.8": {
@@ -16,20 +16,20 @@
       "released": "2026-09-17T16:25:15"
     },
     "3.11": {
-      "version": "5.7.6",
-      "released": "2026-12-13T16:41:40"
+      "version": "5.8.0",
+      "released": "2026-12-17T22:38:37"
     },
     "3.12": {
-      "version": "5.7.6",
-      "released": "2026-12-13T16:41:40"
+      "version": "5.8.0",
+      "released": "2026-12-17T22:38:37"
     },
     "3.13": {
-      "version": "5.7.6",
-      "released": "2026-12-13T16:41:40"
+      "version": "5.8.0",
+      "released": "2026-12-17T22:38:37"
     },
     "3.14": {
-      "version": "5.7.6",
-      "released": "2026-12-13T16:41:40"
+      "version": "5.8.0",
+      "released": "2026-12-17T22:38:37"
     }
   }
 }

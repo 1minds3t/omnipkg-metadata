@@ -1,6 +1,6 @@
 {
   "package": "python-multipart",
-  "last_updated": "0.0.35",
+  "last_updated": "0.0.36",
   "python_compatibility": {
     "3.7": {
       "version": "0.0.8",
@@ -19,20 +19,20 @@
       "released": "2026-06-04T16:18:57"
     },
     "3.11": {
-      "version": "0.0.35",
-      "released": "2026-12-17T07:36:04"
+      "version": "0.0.36",
+      "released": "2026-12-17T11:27:30"
     },
     "3.12": {
-      "version": "0.0.35",
-      "released": "2026-12-17T07:36:04"
+      "version": "0.0.36",
+      "released": "2026-12-17T11:27:30"
     },
     "3.13": {
-      "version": "0.0.35",
-      "released": "2026-12-17T07:36:04"
+      "version": "0.0.36",
+      "released": "2026-12-17T11:27:30"
     },
     "3.14": {
-      "version": "0.0.35",
-      "released": "2026-12-17T07:36:04"
+      "version": "0.0.36",
+      "released": "2026-12-17T11:27:30"
     }
   }
 }

@@ -1,6 +1,6 @@
 {
   "package": "linkify-it-py",
-  "last_updated": "2.2.1",
+  "last_updated": "2.2.2",
   "python_compatibility": {
     "3.7": {
       "version": "2.0.3",
@@ -15,24 +15,24 @@
       "released": "2024-02-04T14:48:02"
     },
     "3.10": {
-      "version": "2.2.1",
-      "released": "2026-12-13T12:19:47"
+      "version": "2.2.2",
+      "released": "2026-12-17T12:29:33"
     },
     "3.11": {
-      "version": "2.2.1",
-      "released": "2026-12-13T12:19:47"
+      "version": "2.2.2",
+      "released": "2026-12-17T12:29:33"
     },
     "3.12": {
-      "version": "2.2.1",
-      "released": "2026-12-13T12:19:47"
+      "version": "2.2.2",
+      "released": "2026-12-17T12:29:33"
     },
     "3.13": {
-      "version": "2.2.1",
-      "released": "2026-12-13T12:19:47"
+      "version": "2.2.2",
+      "released": "2026-12-17T12:29:33"
     },
     "3.14": {
-      "version": "2.2.1",
-      "released": "2026-12-13T12:19:47"
+      "version": "2.2.2",
+      "released": "2026-12-17T12:29:33"
     }
   }
 }

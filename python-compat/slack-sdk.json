@@ -1,38 +1,38 @@
 {
   "package": "slack-sdk",
-  "last_updated": "3.52.0",
+  "last_updated": "3.53.0",
   "python_compatibility": {
     "3.7": {
-      "version": "3.52.0",
-      "released": "2026-12-16T07:28:59"
+      "version": "3.53.0",
+      "released": "2026-12-18T02:51:27"
     },
     "3.8": {
-      "version": "3.52.0",
-      "released": "2026-12-16T07:28:59"
+      "version": "3.53.0",
+      "released": "2026-12-18T02:51:27"
     },
     "3.9": {
-      "version": "3.52.0",
-      "released": "2026-12-16T07:28:59"
+      "version": "3.53.0",
+      "released": "2026-12-18T02:51:27"
     },
     "3.10": {
-      "version": "3.52.0",
-      "released": "2026-12-16T07:28:59"
+      "version": "3.53.0",
+      "released": "2026-12-18T02:51:27"
     },
     "3.11": {
-      "version": "3.52.0",
-      "released": "2026-12-16T07:28:59"
+      "version": "3.53.0",
+      "released": "2026-12-18T02:51:27"
     },
     "3.12": {
-      "version": "3.52.0",
-      "released": "2026-12-16T07:28:59"
+      "version": "3.53.0",
+      "released": "2026-12-18T02:51:27"
     },
     "3.13": {
-      "version": "3.52.0",
-      "released": "2026-12-16T07:28:59"
+      "version": "3.53.0",
+      "released": "2026-12-18T02:51:27"
     },
     "3.14": {
-      "version": "3.52.0",
-      "released": "2026-12-16T07:28:59"
+      "version": "3.53.0",
+      "released": "2026-12-18T02:51:27"
     }
   }
 }
