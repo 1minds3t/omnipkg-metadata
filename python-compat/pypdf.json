@@ -1,6 +1,6 @@
 {
   "package": "pypdf",
-  "last_updated": "7.4.1",
+  "last_updated": "7.4.2",
   "python_compatibility": {
     "3.7": {
       "version": "5.0.0",
@@ -15,24 +15,24 @@
       "released": "2026-10-28T17:00:53"
     },
     "3.10": {
-      "version": "7.4.1",
-      "released": "2026-12-17T14:23:31"
+      "version": "7.4.2",
+      "released": "2026-12-19T09:25:08"
     },
     "3.11": {
-      "version": "7.4.1",
-      "released": "2026-12-17T14:23:31"
+      "version": "7.4.2",
+      "released": "2026-12-19T09:25:08"
     },
     "3.12": {
-      "version": "7.4.1",
-      "released": "2026-12-17T14:23:31"
+      "version": "7.4.2",
+      "released": "2026-12-19T09:25:08"
     },
     "3.13": {
-      "version": "7.4.1",
-      "released": "2026-12-17T14:23:31"
+      "version": "7.4.2",
+      "released": "2026-12-19T09:25:08"
     },
     "3.14": {
-      "version": "7.4.1",
-      "released": "2026-12-17T14:23:31"
+      "version": "7.4.2",
+      "released": "2026-12-19T09:25:08"
     }
   }
 }

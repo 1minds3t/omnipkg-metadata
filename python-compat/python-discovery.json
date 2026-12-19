@@ -1,6 +1,6 @@
 {
   "package": "python-discovery",
-  "last_updated": "1.9.14",
+  "last_updated": "1.9.15",
   "python_compatibility": {
     "3.7": null,
     "3.8": {
@@ -8,28 +8,28 @@
       "released": "2026-09-18T01:31:52"
     },
     "3.9": {
-      "version": "1.9.14",
-      "released": "2026-12-15T00:14:51"
+      "version": "1.9.15",
+      "released": "2026-12-18T23:31:09"
     },
     "3.10": {
-      "version": "1.9.14",
-      "released": "2026-12-15T00:14:51"
+      "version": "1.9.15",
+      "released": "2026-12-18T23:31:09"
     },
     "3.11": {
-      "version": "1.9.14",
-      "released": "2026-12-15T00:14:51"
+      "version": "1.9.15",
+      "released": "2026-12-18T23:31:09"
     },
     "3.12": {
-      "version": "1.9.14",
-      "released": "2026-12-15T00:14:51"
+      "version": "1.9.15",
+      "released": "2026-12-18T23:31:09"
     },
     "3.13": {
-      "version": "1.9.14",
-      "released": "2026-12-15T00:14:51"
+      "version": "1.9.15",
+      "released": "2026-12-18T23:31:09"
     },
     "3.14": {
-      "version": "1.9.14",
-      "released": "2026-12-15T00:14:51"
+      "version": "1.9.15",
+      "released": "2026-12-18T23:31:09"
     }
   }
 }
