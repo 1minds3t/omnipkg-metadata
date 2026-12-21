@@ -1,6 +1,6 @@
 {
   "package": "imageio",
-  "last_updated": "2.38.2",
+  "last_updated": "2.39.0",
   "python_compatibility": {
     "3.7": {
       "version": "2.31.2",
@@ -19,20 +19,20 @@
       "released": "2026-09-28T07:44:06"
     },
     "3.11": {
-      "version": "2.38.2",
-      "released": "2026-11-16T08:43:43"
+      "version": "2.39.0",
+      "released": "2026-12-21T08:03:16"
     },
     "3.12": {
-      "version": "2.38.2",
-      "released": "2026-11-16T08:43:43"
+      "version": "2.39.0",
+      "released": "2026-12-21T08:03:16"
     },
     "3.13": {
-      "version": "2.38.2",
-      "released": "2026-11-16T08:43:43"
+      "version": "2.39.0",
+      "released": "2026-12-21T08:03:16"
     },
     "3.14": {
-      "version": "2.38.2",
-      "released": "2026-11-16T08:43:43"
+      "version": "2.39.0",
+      "released": "2026-12-21T08:03:16"
     }
   }
 }
