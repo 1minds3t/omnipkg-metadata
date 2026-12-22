@@ -1,6 +1,6 @@
 {
   "package": "authlib",
-  "last_updated": "1.9.12",
+  "last_updated": "1.10.0",
   "python_compatibility": {
     "3.7": {
       "version": "1.2.1",
@@ -19,20 +19,20 @@
       "released": "2026-12-16T13:43:15"
     },
     "3.11": {
-      "version": "1.9.12",
-      "released": "2026-12-16T13:43:15"
+      "version": "1.10.0",
+      "released": "2026-12-21T21:01:42"
     },
     "3.12": {
-      "version": "1.9.12",
-      "released": "2026-12-16T13:43:15"
+      "version": "1.10.0",
+      "released": "2026-12-21T21:01:42"
     },
     "3.13": {
-      "version": "1.9.12",
-      "released": "2026-12-16T13:43:15"
+      "version": "1.10.0",
+      "released": "2026-12-21T21:01:42"
     },
     "3.14": {
-      "version": "1.9.12",
-      "released": "2026-12-16T13:43:15"
+      "version": "1.10.0",
+      "released": "2026-12-21T21:01:42"
     }
   }
 }

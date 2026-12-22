@@ -1,6 +1,6 @@
 {
   "package": "fastapi-cli",
-  "last_updated": "0.0.34",
+  "last_updated": "0.0.35",
   "python_compatibility": {
     "3.7": {
       "version": "0.0.1",
@@ -19,20 +19,20 @@
       "released": "2026-11-11T09:18:04"
     },
     "3.11": {
-      "version": "0.0.34",
-      "released": "2026-11-13T16:44:55"
+      "version": "0.0.35",
+      "released": "2026-12-21T21:42:47"
     },
     "3.12": {
-      "version": "0.0.34",
-      "released": "2026-11-13T16:44:55"
+      "version": "0.0.35",
+      "released": "2026-12-21T21:42:47"
     },
     "3.13": {
-      "version": "0.0.34",
-      "released": "2026-11-13T16:44:55"
+      "version": "0.0.35",
+      "released": "2026-12-21T21:42:47"
     },
     "3.14": {
-      "version": "0.0.34",
-      "released": "2026-11-13T16:44:55"
+      "version": "0.0.35",
+      "released": "2026-12-21T21:42:47"
     }
   }
 }
