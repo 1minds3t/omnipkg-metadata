@@ -1,6 +1,6 @@
 {
   "package": "jsonpointer",
-  "last_updated": "3.12",
+  "last_updated": "3.13",
   "python_compatibility": {
     "3.7": {
       "version": "3.0.0",
@@ -15,24 +15,24 @@
       "released": "2024-06-10T19:24:40"
     },
     "3.10": {
-      "version": "3.12",
-      "released": "2026-11-11T09:34:21"
+      "version": "3.13",
+      "released": "2026-12-23T09:15:39"
     },
     "3.11": {
-      "version": "3.12",
-      "released": "2026-11-11T09:34:21"
+      "version": "3.13",
+      "released": "2026-12-23T09:15:39"
     },
     "3.12": {
-      "version": "3.12",
-      "released": "2026-11-11T09:34:21"
+      "version": "3.13",
+      "released": "2026-12-23T09:15:39"
     },
     "3.13": {
-      "version": "3.12",
-      "released": "2026-11-11T09:34:21"
+      "version": "3.13",
+      "released": "2026-12-23T09:15:39"
     },
     "3.14": {
-      "version": "3.12",
-      "released": "2026-11-11T09:34:21"
+      "version": "3.13",
+      "released": "2026-12-23T09:15:39"
     }
   }
 }
