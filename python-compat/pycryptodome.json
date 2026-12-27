@@ -1,6 +1,6 @@
 {
   "package": "pycryptodome",
-  "last_updated": "4.8.0",
+  "last_updated": "4.8.1",
   "python_compatibility": {
     "3.7": {
       "version": "3.24.1",
@@ -11,28 +11,28 @@
       "released": "2026-10-11T19:09:08"
     },
     "3.9": {
-      "version": "4.8.0",
-      "released": "2026-12-13T11:30:24"
+      "version": "4.8.1",
+      "released": "2026-12-26T18:54:41"
     },
     "3.10": {
-      "version": "4.8.0",
-      "released": "2026-12-13T11:30:24"
+      "version": "4.8.1",
+      "released": "2026-12-26T18:54:41"
     },
     "3.11": {
-      "version": "4.8.0",
-      "released": "2026-12-13T11:30:24"
+      "version": "4.8.1",
+      "released": "2026-12-26T18:54:41"
     },
     "3.12": {
-      "version": "4.8.0",
-      "released": "2026-12-13T11:30:24"
+      "version": "4.8.1",
+      "released": "2026-12-26T18:54:41"
     },
     "3.13": {
-      "version": "4.8.0",
-      "released": "2026-12-13T11:30:24"
+      "version": "4.8.1",
+      "released": "2026-12-26T18:54:41"
     },
     "3.14": {
-      "version": "4.8.0",
-      "released": "2026-12-13T11:30:24"
+      "version": "4.8.1",
+      "released": "2026-12-26T18:54:41"
     }
   }
 }
