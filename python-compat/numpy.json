@@ -1,6 +1,6 @@
 {
   "package": "numpy",
-  "last_updated": "2.5.5",
+  "last_updated": "2.6.0",
   "python_compatibility": {
     "3.7": {
       "version": "1.21.6",
@@ -23,16 +23,16 @@
       "released": "2026-05-18T23:33:13"
     },
     "3.12": {
-      "version": "2.5.5",
-      "released": "2026-11-15T21:30:10"
+      "version": "2.6.0",
+      "released": "2026-12-28T19:11:19"
     },
     "3.13": {
-      "version": "2.5.5",
-      "released": "2026-11-15T21:30:10"
+      "version": "2.6.0",
+      "released": "2026-12-28T19:11:19"
     },
     "3.14": {
-      "version": "2.5.5",
-      "released": "2026-11-15T21:30:10"
+      "version": "2.6.0",
+      "released": "2026-12-28T19:11:19"
     }
   }
 }

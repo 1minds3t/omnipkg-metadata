@@ -1,6 +1,6 @@
 {
   "package": "fastapi",
-  "last_updated": "0.169.1",
+  "last_updated": "0.170.2",
   "python_compatibility": {
     "3.7": {
       "version": "0.103.2",
@@ -19,20 +19,20 @@
       "released": "2026-11-11T22:29:51"
     },
     "3.11": {
-      "version": "0.169.1",
-      "released": "2026-12-27T20:44:33"
+      "version": "0.170.2",
+      "released": "2026-12-29T10:58:13"
     },
     "3.12": {
-      "version": "0.169.1",
-      "released": "2026-12-27T20:44:33"
+      "version": "0.170.2",
+      "released": "2026-12-29T10:58:13"
     },
     "3.13": {
-      "version": "0.169.1",
-      "released": "2026-12-27T20:44:33"
+      "version": "0.170.2",
+      "released": "2026-12-29T10:58:13"
     },
     "3.14": {
-      "version": "0.169.1",
-      "released": "2026-12-27T20:44:33"
+      "version": "0.170.2",
+      "released": "2026-12-29T10:58:13"
     }
   }
 }
