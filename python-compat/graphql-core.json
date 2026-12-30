@@ -1,38 +1,38 @@
 {
   "package": "graphql-core",
-  "last_updated": "3.3.2",
+  "last_updated": "3.3.3",
   "python_compatibility": {
     "3.7": {
-      "version": "3.2.14",
-      "released": "2026-11-06T21:41:58"
+      "version": "3.2.15",
+      "released": "2026-12-29T14:54:58"
     },
     "3.8": {
-      "version": "3.2.14",
-      "released": "2026-11-06T21:41:58"
+      "version": "3.2.15",
+      "released": "2026-12-29T14:54:58"
     },
     "3.9": {
-      "version": "3.2.14",
-      "released": "2026-11-06T21:41:58"
+      "version": "3.2.15",
+      "released": "2026-12-29T14:54:58"
     },
     "3.10": {
-      "version": "3.3.2",
-      "released": "2026-11-06T21:41:52"
+      "version": "3.3.3",
+      "released": "2026-12-29T14:54:57"
     },
     "3.11": {
-      "version": "3.3.2",
-      "released": "2026-11-06T21:41:52"
+      "version": "3.3.3",
+      "released": "2026-12-29T14:54:57"
     },
     "3.12": {
-      "version": "3.3.2",
-      "released": "2026-11-06T21:41:52"
+      "version": "3.3.3",
+      "released": "2026-12-29T14:54:57"
     },
     "3.13": {
-      "version": "3.3.2",
-      "released": "2026-11-06T21:41:52"
+      "version": "3.3.3",
+      "released": "2026-12-29T14:54:57"
     },
     "3.14": {
-      "version": "3.3.2",
-      "released": "2026-11-06T21:41:52"
+      "version": "3.3.3",
+      "released": "2026-12-29T14:54:57"
     }
   }
 }

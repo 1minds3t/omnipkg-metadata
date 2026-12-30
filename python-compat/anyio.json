@@ -1,6 +1,6 @@
 {
   "package": "anyio",
-  "last_updated": "4.16.0",
+  "last_updated": "4.17.0",
   "python_compatibility": {
     "3.7": {
       "version": "3.7.1",
@@ -19,20 +19,20 @@
       "released": "2026-11-01T11:20:05"
     },
     "3.11": {
-      "version": "4.16.0",
-      "released": "2026-11-01T11:20:05"
+      "version": "4.17.0",
+      "released": "2026-12-29T22:16:40"
     },
     "3.12": {
-      "version": "4.16.0",
-      "released": "2026-11-01T11:20:05"
+      "version": "4.17.0",
+      "released": "2026-12-29T22:16:40"
     },
     "3.13": {
-      "version": "4.16.0",
-      "released": "2026-11-01T11:20:05"
+      "version": "4.17.0",
+      "released": "2026-12-29T22:16:40"
     },
     "3.14": {
-      "version": "4.16.0",
-      "released": "2026-11-01T11:20:05"
+      "version": "4.17.0",
+      "released": "2026-12-29T22:16:40"
     }
   }
 }

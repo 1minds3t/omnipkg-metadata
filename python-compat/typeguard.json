@@ -1,6 +1,6 @@
 {
   "package": "typeguard",
-  "last_updated": "4.7.0",
+  "last_updated": "4.8.0",
   "python_compatibility": {
     "3.7": {
       "version": "2.13.3",
@@ -15,24 +15,24 @@
       "released": "2026-05-14T12:59:39"
     },
     "3.10": {
-      "version": "4.7.0",
-      "released": "2026-12-06T16:49:26"
+      "version": "4.8.0",
+      "released": "2026-12-29T15:12:23"
     },
     "3.11": {
-      "version": "4.7.0",
-      "released": "2026-12-06T16:49:26"
+      "version": "4.8.0",
+      "released": "2026-12-29T15:12:23"
     },
     "3.12": {
-      "version": "4.7.0",
-      "released": "2026-12-06T16:49:26"
+      "version": "4.8.0",
+      "released": "2026-12-29T15:12:23"
     },
     "3.13": {
-      "version": "4.7.0",
-      "released": "2026-12-06T16:49:26"
+      "version": "4.8.0",
+      "released": "2026-12-29T15:12:23"
     },
     "3.14": {
-      "version": "4.7.0",
-      "released": "2026-12-06T16:49:26"
+      "version": "4.8.0",
+      "released": "2026-12-29T15:12:23"
     }
   }
 }

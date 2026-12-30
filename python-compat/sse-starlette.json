@@ -1,6 +1,6 @@
 {
   "package": "sse-starlette",
-  "last_updated": "5.0.0",
+  "last_updated": "5.0.1",
   "python_compatibility": {
     "3.7": {
       "version": "0.10.3",
@@ -19,20 +19,20 @@
       "released": "2026-10-24T08:45:10"
     },
     "3.11": {
-      "version": "5.0.0",
-      "released": "2026-12-27T15:59:38"
+      "version": "5.0.1",
+      "released": "2026-12-30T10:39:11"
     },
     "3.12": {
-      "version": "5.0.0",
-      "released": "2026-12-27T15:59:38"
+      "version": "5.0.1",
+      "released": "2026-12-30T10:39:11"
     },
     "3.13": {
-      "version": "5.0.0",
-      "released": "2026-12-27T15:59:38"
+      "version": "5.0.1",
+      "released": "2026-12-30T10:39:11"
     },
     "3.14": {
-      "version": "5.0.0",
-      "released": "2026-12-27T15:59:38"
+      "version": "5.0.1",
+      "released": "2026-12-30T10:39:11"
     }
   }
 }
