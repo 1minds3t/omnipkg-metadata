@@ -1,6 +1,6 @@
 {
   "package": "cbor2",
-  "last_updated": "6.3.0",
+  "last_updated": "6.4.0",
   "python_compatibility": {
     "3.7": {
       "version": "5.4.6",
@@ -19,20 +19,20 @@
       "released": "2026-11-13T22:57:15"
     },
     "3.11": {
-      "version": "6.3.0",
-      "released": "2026-11-13T22:57:15"
+      "version": "6.4.0",
+      "released": "2026-12-30T18:18:46"
     },
     "3.12": {
-      "version": "6.3.0",
-      "released": "2026-11-13T22:57:15"
+      "version": "6.4.0",
+      "released": "2026-12-30T18:18:46"
     },
     "3.13": {
-      "version": "6.3.0",
-      "released": "2026-11-13T22:57:15"
+      "version": "6.4.0",
+      "released": "2026-12-30T18:18:46"
     },
     "3.14": {
-      "version": "6.3.0",
-      "released": "2026-11-13T22:57:15"
+      "version": "6.4.0",
+      "released": "2026-12-30T18:18:46"
     }
   }
 }
