@@ -1,0 +1,29 @@
+{
+  "package": "agent-client-protocol",
+  "last_updated": "1.2.0",
+  "python_compatibility": {
+    "3.7": null,
+    "3.8": null,
+    "3.9": null,
+    "3.10": {
+      "version": "1.2.0",
+      "released": "2026-12-27T19:38:52"
+    },
+    "3.11": {
+      "version": "1.2.0",
+      "released": "2026-12-27T19:38:52"
+    },
+    "3.12": {
+      "version": "1.2.0",
+      "released": "2026-12-27T19:38:52"
+    },
+    "3.13": {
+      "version": "1.2.0",
+      "released": "2026-12-27T19:38:52"
+    },
+    "3.14": {
+      "version": "1.2.0",
+      "released": "2026-12-27T19:38:52"
+    }
+  }
+}

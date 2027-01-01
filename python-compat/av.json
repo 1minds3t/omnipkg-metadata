@@ -1,6 +1,6 @@
 {
   "package": "av",
-  "last_updated": "19.1.0",
+  "last_updated": "19.2.0",
   "python_compatibility": {
     "3.7": {
       "version": "14.3.0",
@@ -19,20 +19,20 @@
       "released": "2026-06-07T05:51:40"
     },
     "3.11": {
-      "version": "18.1.1",
-      "released": "2026-11-21T05:06:50"
+      "version": "19.2.0",
+      "released": "2027-01-01T00:36:08"
     },
     "3.12": {
-      "version": "19.1.0",
-      "released": "2026-12-12T07:07:04"
+      "version": "19.2.0",
+      "released": "2027-01-01T00:36:08"
     },
     "3.13": {
-      "version": "19.1.0",
-      "released": "2026-12-12T07:07:04"
+      "version": "19.2.0",
+      "released": "2027-01-01T00:36:08"
     },
     "3.14": {
-      "version": "19.1.0",
-      "released": "2026-12-12T07:07:04"
+      "version": "19.2.0",
+      "released": "2027-01-01T00:36:08"
     }
   }
 }
