@@ -1,6 +1,6 @@
 {
   "package": "pycparser",
-  "last_updated": "3.12",
+  "last_updated": "3.13",
   "python_compatibility": {
     "3.7": {
       "version": "2.21",
@@ -19,20 +19,20 @@
       "released": "2026-10-09T12:56:58"
     },
     "3.11": {
-      "version": "3.12",
-      "released": "2026-10-22T13:40:02"
+      "version": "3.13",
+      "released": "2027-01-01T12:20:32"
     },
     "3.12": {
-      "version": "3.12",
-      "released": "2026-10-22T13:40:02"
+      "version": "3.13",
+      "released": "2027-01-01T12:20:32"
     },
     "3.13": {
-      "version": "3.12",
-      "released": "2026-10-22T13:40:02"
+      "version": "3.13",
+      "released": "2027-01-01T12:20:32"
     },
     "3.14": {
-      "version": "3.12",
-      "released": "2026-10-22T13:40:02"
+      "version": "3.13",
+      "released": "2027-01-01T12:20:32"
     }
   }
 }

@@ -1,6 +1,6 @@
 {
   "package": "caio",
-  "last_updated": "1.0.1",
+  "last_updated": "1.0.2",
   "python_compatibility": {
     "3.7": {
       "version": "0.9.22",
@@ -15,24 +15,24 @@
       "released": "2025-04-23T16:31:01"
     },
     "3.10": {
-      "version": "1.0.1",
-      "released": "2026-12-26T18:08:49"
+      "version": "1.0.2",
+      "released": "2027-01-01T17:05:11"
     },
     "3.11": {
-      "version": "1.0.1",
-      "released": "2026-12-26T18:08:49"
+      "version": "1.0.2",
+      "released": "2027-01-01T17:05:11"
     },
     "3.12": {
-      "version": "1.0.1",
-      "released": "2026-12-26T18:08:49"
+      "version": "1.0.2",
+      "released": "2027-01-01T17:05:11"
     },
     "3.13": {
-      "version": "1.0.1",
-      "released": "2026-12-26T18:08:49"
+      "version": "1.0.2",
+      "released": "2027-01-01T17:05:11"
     },
     "3.14": {
-      "version": "1.0.1",
-      "released": "2026-12-26T18:08:49"
+      "version": "1.0.2",
+      "released": "2027-01-01T17:05:11"
     }
   }
 }
